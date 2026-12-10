@@ -77,3 +77,8 @@ Veilward je obrambena Android aplikacija za privatnost i sigurnost: lokalni DNS 
 **Javno preuzimanje još nije omogućeno.** Izvorni kod ostaje privatnim, a javno se objavljuju samo odobrene produkcijske binarne datoteke i dokumenti za provjeru. VPN DNS, MobSF i Cloudflare tokeni nisu dio ovoga repozitorija.
 
 Ako sumnjate na napredan spyware ili već kompromitirani uređaj, obratite se neovisnom stručnjaku za digitalnu sigurnost ili saveznoj sigurnosnoj pomoći. Ova aplikacija ne jamči zaustavljanje zero-click napada.
+
+
+## Contact
+
+Contact: add authorized public details.
