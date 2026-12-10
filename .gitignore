@@ -1,0 +1,8 @@
+.DS_Store
+*.jks
+*.keystore
+.env
+.env.*
+!/ .env.example
+out-apk/
+releases/
