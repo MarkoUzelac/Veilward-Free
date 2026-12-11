@@ -88,7 +88,7 @@ a{color:var(--cyan)}.wrap{width:min(920px,calc(100% - 32px));margin:auto;padding
       if (report.engine !== "MobSF" || report.scan_cleanup !== "deleted" || !report.file || report.file.sha256 !== hash) throw new Error("MobSF evidence is missing, mismatched, or does not confirm scan cleanup.");
     }
     if (!/no clamav detections/i.test(clamav) || !clamav.includes(m.sha256.standard) || !clamav.includes(m.sha256.smsguard)) throw new Error("ClamAV evidence is missing, mismatched, or reports a detection.");
-    if (!/Result:\\s*PASS on Android 15 Google Play emulator/i.test(play)) throw new Error("Google Play Services emulator evidence is missing or unsuccessful.");
+    if (!/Result:\s*PASS on Android 15 Google Play emulator/i.test(play)) throw new Error("Google Play Services emulator evidence is missing or unsuccessful.");
   };
   const renderLinks = m => {
     $("standardLink").innerHTML = '<a class="button" rel="noopener" href="' + escapeHtml(m.files.standard) + '">Download Standard APK</a>';
