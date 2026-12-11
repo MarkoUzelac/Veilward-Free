@@ -1,44 +1,116 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080b18">
-  <meta name="description" content="Official Veilward Android binary downloads and verification status.">
-  <title>Veilward · Official Downloads</title>
-  <style>
-    :root{color-scheme:dark;--bg:#080b18;--panel:#11172b;--line:#293653;--text:#eef2ff;--muted:#9aa8c3;--violet:#a78bfa;--cyan:#67d5f7;--amber:#f6c76d;--green:#65e6b1}
-    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 70% -15%,#29205b 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
-    a{color:var(--cyan)}.wrap{width:min(920px,calc(100% - 32px));margin:auto;padding:40px 0 64px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:48px}.brand{display:flex;align-items:center;gap:12px;font-weight:800}.shield{display:grid;place-items:center;width:42px;height:48px;border:1px solid #8b5cf6;border-radius:14px;background:linear-gradient(145deg,#2c3c82,#32145c);color:#d9ccff}.top a{text-decoration:none;color:var(--muted)}.hero{text-align:center;padding:24px 16px 42px}.eyebrow{color:var(--cyan);font:11px ui-monospace,monospace;letter-spacing:.22em;text-transform:uppercase}h1{font-size:clamp(38px,7vw,68px);line-height:1.04;letter-spacing:-.055em;margin:16px 0}.lead{max-width:680px;margin:auto;color:var(--muted);font-size:18px}.status{display:inline-flex;gap:9px;align-items:center;margin-top:26px;padding:9px 16px;border:1px solid #80632c;border-radius:999px;background:#2a2111;color:var(--amber);font:12px ui-monospace,monospace}.dot{width:7px;height:7px;border-radius:50%;background:var(--amber)}.panel{margin:14px 0;padding:28px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(150deg,#151d35,#0f1426)}.panel h2{margin:0 0 8px}.muted{color:var(--muted)}.row{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:16px 0;border-top:1px solid #28334d}.row:first-of-type{margin-top:18px}.disabled{display:inline-block;padding:10px 17px;border:1px solid #35415a;border-radius:11px;background:#283047;color:#77839d;font-weight:700;cursor:not-allowed}.callout{margin-top:18px;padding:14px 18px;border-left:3px solid var(--violet);border-radius:0 12px 12px 0;background:#17172b}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.tile{padding:16px;border:1px solid var(--line);border-radius:14px;background:#0d1426}.tile strong{display:block}.tile span{color:var(--muted);font-size:12px}footer{text-align:center;margin-top:40px;color:#71809b;font-size:12px}@media(max-width:650px){.top{margin-bottom:28px}.panel{padding:20px}.row{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}}
-  </style>
-</head>
-<body>
-<main class="wrap">
-  <header class="top"><div class="brand"><span class="shield">V</span><span>VEILWARD</span></div><a href="/">Repository overview ↗</a></header>
-  <section class="hero">
-    <div class="eyebrow">OFFICIAL ANDROID DISTRIBUTION</div>
-    <h1>Protection.<br><span style="color:var(--violet)">With evidence.</span></h1>
-    <p class="lead">The official status and verification page for Veilward Free 1.1.0. Application source code remains private.</p>
-    <div class="status"><i class="dot"></i> PUBLIC APK RELEASE PENDING VERIFICATION</div>
-  </section>
-  <section class="panel">
-    <h2>Veilward Free 1.1.0</h2>
-    <p class="muted">No production APK is currently published. Debug-signed CI artifacts are not releases and must never be installed as production builds.</p>
-    <div class="row"><div><strong>Standard APK</strong><div class="muted">Android 8.0+ · com.markouzelac.privacyhardening</div></div><div><span class="disabled" aria-disabled="true">Download not available</span></div></div>
-    <div class="row"><div><strong>SMS Guard APK</strong><div class="muted">Separate sideload-only variant · com.markouzelac.privacyhardening.smsguard</div></div><div><span class="disabled" aria-disabled="true">Download not available</span></div></div>
-    <div class="callout"><strong>Why is downloading disabled?</strong><br>The owner-controlled signing key, pinned signer certificate, both-APK CI checks, exact scan reports, and physical-device QA evidence have not been published for a release.</div>
-  </section>
-  <section class="panel">
-    <h2>Required release evidence</h2>
-    <div class="grid">
-      <div class="tile"><strong>SHA256SUMS.txt</strong><span>Exact APK file integrity</span></div>
-      <div class="tile"><strong>SIGNING-CERTS.txt</strong><span>Release signer fingerprints</span></div>
-      <div class="tile"><strong>Security reports</strong><span>ClamAV, MobSF, emulator QA</span></div>
-    </div>
-  </section>
-  <section class="panel"><h2>Release manifest</h2><p class="muted"><a href="latest.json">downloads/latest.json</a> remains in pending state until verified production binaries exist.</p></section>
-  <section class="panel"><h2>Privacy and distribution</h2><p class="muted">Only approved production APK binaries and verification files will be offered publicly. Source code, signing keys, API keys, CI secrets, and tunnel credentials are excluded.</p></section>
-  <footer>VEILWARD · PRIVATE SOURCE · PUBLIC VERIFIED BINARIES ONLY · © 2026 MARKO UZELAC</footer>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b18"><title>Veilward · Official Downloads</title>
+<style>
+:root{color-scheme:dark;--bg:#080b18;--panel:#11172b;--line:#293653;--text:#eef2ff;--muted:#9aa8c3;--violet:#a78bfa;--cyan:#67d5f7;--amber:#f6c76d;--green:#65e6b1}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 70% -15%,#29205b 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}
+a{color:var(--cyan)}.wrap{width:min(920px,calc(100% - 32px));margin:auto;padding:40px 0 64px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:48px}.brand{display:flex;align-items:center;gap:12px;font-weight:800}.shield{display:grid;place-items:center;width:42px;height:48px;border:1px solid #8b5cf6;border-radius:14px;background:linear-gradient(145deg,#2c3c82,#32145c);color:#d9ccff}.top a{text-decoration:none;color:var(--muted)}
+.hero{text-align:center;padding:24px 16px 42px}.eyebrow{color:var(--cyan);font:11px ui-monospace,monospace;letter-spacing:.22em;text-transform:uppercase}h1{font-size:clamp(38px,7vw,68px);line-height:1.04;letter-spacing:-.055em;margin:16px 0}.lead{max-width:680px;margin:auto;color:var(--muted);font-size:18px}
+.status{display:inline-flex;gap:9px;align-items:center;margin-top:26px;padding:9px 16px;border:1px solid #80632c;border-radius:999px;background:#2a2111;color:var(--amber);font:12px ui-monospace,monospace}.dot{width:7px;height:7px;border-radius:50%;background:var(--amber)}.status.available{border-color:#26765b;background:#102b27;color:var(--green)}.status.available .dot{background:var(--green)}
+.panel{margin:14px 0;padding:28px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(150deg,#151d35,#0f1426)}.panel h2{margin:0 0 8px}.muted{color:var(--muted)}.row{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:16px 0;border-top:1px solid #28334d}.row:first-of-type{margin-top:18px}
+.button{display:inline-block;padding:10px 17px;border:1px solid #4779bb;border-radius:11px;background:linear-gradient(120deg,#263a78,#4b2879);color:white;text-decoration:none;font-weight:750}.button:focus-visible,a:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}.disabled{display:inline-block;padding:10px 17px;border:1px solid #35415a;border-radius:11px;background:#283047;color:#77839d;font-weight:700;cursor:not-allowed}
+.callout{margin-top:18px;padding:14px 18px;border-left:3px solid var(--violet);border-radius:0 12px 12px 0;background:#17172b}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.tile{padding:16px;border:1px solid var(--line);border-radius:14px;background:#0d1426}.tile strong{display:block}.tile span{color:var(--muted);font-size:12px}#detail{overflow-wrap:anywhere}footer{text-align:center;margin-top:40px;color:#71809b;font-size:12px}
+@media(max-width:650px){.top{margin-bottom:28px}.panel{padding:20px}.row{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="brand"><span class="shield">V</span><span>VEILWARD</span></div><a href="../">Repository overview ↗</a></header>
+<section class="hero"><div class="eyebrow">OFFICIAL ANDROID DISTRIBUTION</div><h1>Protection.<br><span style="color:var(--violet)">With evidence.</span></h1>
+<p class="lead">The official status and verification page for Veilward Free 1.1.0. Application source code remains private.</p>
+<div id="status" class="status" role="status" aria-live="polite"><i class="dot"></i><span id="statusText">CHECKING RELEASE MANIFEST</span></div></section>
+<section class="panel"><h2>Veilward Free <span id="version">1.1.0</span></h2>
+<p class="muted" id="detail">No production APK is available until the exact APK hashes, signer fingerprints, ClamAV and MobSF reports, and emulator evidence are validated.</p>
+<div class="row"><div><strong>Standard APK</strong><div class="muted">Android 8.0+ · com.markouzelac.privacyhardening</div></div><div id="standardLink"><span class="disabled" aria-disabled="true">Download not available</span></div></div>
+<div class="row"><div><strong>SMS Guard APK</strong><div class="muted">Separate sideload-only variant · com.markouzelac.privacyhardening.smsguard</div></div><div id="smsguardLink"><span class="disabled" aria-disabled="true">Download not available</span></div></div>
+<div class="callout" id="reason"><strong>Downloads are locked.</strong><br>The public manifest is pending or verification evidence is missing. This page fails closed and never substitutes a debug-signed APK.</div></section>
+<section class="panel"><h2>Release verification</h2><div class="grid">
+<div class="tile"><strong>SHA256SUMS.txt</strong><span>Integrity checks for the exact APK files</span></div><div class="tile"><strong>SIGNING-CERTS.txt</strong><span>Release signer certificate fingerprints</span></div><div class="tile"><strong>Security reports</strong><span>ClamAV, MobSF, Play Services smoke test</span></div>
+</div><p id="evidenceLinks" class="muted">Evidence links become available only after each referenced file is present and validated.</p></section>
+<section class="panel"><h2>Privacy and distribution</h2><p class="muted">Only approved production APK binaries and verification files are offered here. Source code, keystores, API keys, Cloudflare tokens, CI secrets and private infrastructure configuration are excluded.</p></section>
+<footer>VEILWARD · PRIVATE SOURCE · PUBLIC VERIFIED BINARIES ONLY · © 2026 MARKO UZELAC</footer>
 </main>
-</body>
-</html>
+<script>
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const shaPattern = /^[a-f0-9]{64}$/i;
+  const commitPattern = /^[a-f0-9]{40}$/i;
+  const normalize = value => String(value || "").replace(/:/g, "").trim().toLowerCase();
+  const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const safePath = path => typeof path === "string" && path.length > 0 && !path.startsWith("/") && !path.includes("\\") && path.split("/").every(p => p && p !== "." && p !== "..");
+  const failClosed = reason => {
+    $("status").classList.remove("available");
+    $("statusText").textContent = "PUBLIC APK RELEASE PENDING VERIFICATION";
+    $("version").textContent = "1.1.0";
+    $("detail").textContent = reason;
+    $("reason").innerHTML = "<strong>Downloads are locked.</strong><br>" + escapeHtml(reason);
+    $("standardLink").innerHTML = '<span class="disabled" aria-disabled="true">Download not available</span>';
+    $("smsguardLink").innerHTML = '<span class="disabled" aria-disabled="true">Download not available</span>';
+    $("evidenceLinks").textContent = "Evidence links become available only after each referenced file is present and validated.";
+  };
+  const fetchBinaryHash = async path => {
+    if (!safePath(path)) throw new Error("Unsafe APK path in manifest.");
+    const r = await fetch(path,{cache:"no-store",credentials:"omit"});
+    if (!r.ok) throw new Error("A referenced APK binary is not available.");
+    const bytes = await r.arrayBuffer();
+    const digest = await crypto.subtle.digest("SHA-256",bytes);
+    return Array.from(new Uint8Array(digest)).map(x => x.toString(16).padStart(2,"0")).join("");
+  };
+  const fetchText = async path => {
+    if (!safePath(path)) throw new Error("Unsafe evidence path in manifest.");
+    const r = await fetch(path,{cache:"no-store",credentials:"omit"});
+    if (!r.ok) throw new Error("A required release evidence file is missing.");
+    return r.text();
+  };
+  const verify = async m => {
+    if (!m || m.status !== "available") throw new Error(m && m.message ? m.message : "No verified production APK is published yet.");
+    if (m.product !== "Veilward" || m.version !== "1.1.0" || m.versionCode !== 2) throw new Error("Release identity does not match the approved Veilward 1.1.0 release.");
+    if (!commitPattern.test(m.sourceCommit || "")) throw new Error("Source commit evidence is missing.");
+    if (!m.sha256 || !shaPattern.test(m.sha256.standard || "") || !shaPattern.test(m.sha256.smsguard || "")) throw new Error("Exact SHA-256 values for both APKs are required.");
+    if (!shaPattern.test(normalize(m.signerCertificateSha256))) throw new Error("Production signer fingerprint is missing.");
+    const required = ["standard","smsguard","sha256","signing","clamav","mobsfStandard","mobsfSmsguard","playServices"];
+    if (!m.files || required.some(k => !safePath(m.files[k]))) throw new Error("A required release file path is missing or unsafe.");
+    const results = await Promise.all([
+      fetchText(m.files.sha256), fetchText(m.files.signing), fetchText(m.files.clamav),
+      fetchText(m.files.mobsfStandard), fetchText(m.files.mobsfSmsguard), fetchText(m.files.playServices),
+      fetchBinaryHash(m.files.standard),
+      fetchBinaryHash(m.files.smsguard)
+    ]);
+    const [checksum,signing,clamav,mobsfStdText,mobsfSmsText,play,stdHash,smsHash] = results;
+    if (stdHash !== m.sha256.standard || smsHash !== m.sha256.smsguard) throw new Error("Downloaded APK bytes do not match the manifest SHA-256 values.");
+    const lines = checksum.split(/\r?\n/).map(x => x.trim());
+    if (!lines.some(x => x.startsWith(m.sha256.standard + "  ") && x.endsWith("Veilward.apk"))) throw new Error("Standard APK checksum does not match the release manifest.");
+    if (!lines.some(x => x.startsWith(m.sha256.smsguard + "  ") && x.endsWith("Veilward-SMSGuard.apk"))) throw new Error("SMS Guard APK checksum does not match the release manifest.");
+    if (!normalize(signing).includes(normalize(m.signerCertificateSha256))) throw new Error("Published signer report does not match the manifest fingerprint.");
+    const a = JSON.parse(mobsfStdText), b = JSON.parse(mobsfSmsText);
+    for (const [report,hash] of [[a,m.sha256.standard],[b,m.sha256.smsguard]]) {
+      if (report.engine !== "MobSF" || report.scan_cleanup !== "deleted" || !report.file || report.file.sha256 !== hash) throw new Error("MobSF evidence is missing, mismatched, or does not confirm scan cleanup.");
+    }
+    if (!/no clamav detections/i.test(clamav) || !clamav.includes(m.sha256.standard) || !clamav.includes(m.sha256.smsguard)) throw new Error("ClamAV evidence is missing, mismatched, or reports a detection.");
+    if (!/Result:\s*PASS on Android 15 Google Play emulator/i.test(play)) throw new Error("Google Play Services emulator evidence is missing or unsuccessful.");
+  };
+  const renderLinks = m => {
+    $("standardLink").innerHTML = '<a class="button" rel="noopener" href="' + escapeHtml(m.files.standard) + '">Download Standard APK</a>';
+    $("smsguardLink").innerHTML = '<a class="button" rel="noopener" href="' + escapeHtml(m.files.smsguard) + '">Download SMS Guard APK</a>';
+    $("evidenceLinks").innerHTML = ["sha256","signing","clamav","mobsfStandard","mobsfSmsguard","playServices"].map(k => '<a href="' + escapeHtml(m.files[k]) + '">' + escapeHtml(k) + '</a>').join(" · ");
+    $("version").textContent = m.version;
+    $("detail").textContent = "Version " + m.version + " · versionCode " + m.versionCode + " · signer verified · both APKs and all required reports match the manifest.";
+    $("reason").innerHTML = "<strong>Verification completed.</strong><br>Checksums, signer fingerprint, ClamAV/MobSF reports, APK paths and Android 15 Google Play smoke evidence were checked. Automated verification does not guarantee malware-free software.";
+    $("status").classList.add("available");
+    $("statusText").textContent = "VERIFICATION FILES MATCH MANIFEST";
+  };
+  (async () => {
+    try {
+      const r = await fetch("./latest.json",{cache:"no-store",credentials:"omit"});
+      if (!r.ok) throw new Error("Release manifest is unavailable.");
+      const m = await r.json();
+      await verify(m);
+      renderLinks(m);
+    } catch (e) {
+      failClosed(e && e.message ? e.message : "No verified production APK is published yet.");
+    }
+  })();
+})();
+</script>
+</body></html>
