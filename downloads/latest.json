@@ -1,9 +1,15 @@
 {
-  "status": "pending",
+  "status": "built-not-mirrored",
   "product": "Veilward",
   "version": "1.1.0",
   "versionCode": 2,
-  "message": "No production APK is published yet. Downloads unlock only after production signing and all release checks are complete.",
+  "message": "Veilward Free 1.1.0 is built and signed. The files are not yet published in this public repository, so no download is offered here.",
+  "files": [
+    {"name": "veilward-1.1.0.apk", "variant": "standard", "size": 725252, "sha256": "090c1f20a1d2dd2630db6afb3f73d2f6cf7628a86c27d277cdd6c89f8a7de719"},
+    {"name": "veilward-1.1.0-smsguard.apk", "variant": "smsguard", "size": 727280, "sha256": "43ab5f0511ea7773af46323ec66735b1d0571dd95a38c4b9450df4336ae1c3e4"},
+    {"name": "SHA256SUMS.txt", "size": 179, "sha256": "81d84ec84770747287b458a70730b28eb581e75c5854e13c915e775cdc5b55ab"},
+    {"name": "SIGNING-CERTS.txt", "size": 675, "sha256": "55b9c467eadbc83b9dcc4cda41ac41f52dbb0170a63fb5deae83cb3bd0fb8b2b"}
+  ],
   "source": "private",
   "distribution": "binary-only"
 }
