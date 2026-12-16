@@ -38,7 +38,7 @@ a{color:var(--cyan)}.wrap{width:min(920px,calc(100% - 32px));margin:auto;padding
   const commitPattern = /^[a-f0-9]{40}$/i;
   const normalize = value => String(value || "").replace(/:/g, "").trim().toLowerCase();
   const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  const safePath = path => typeof path === "string" && path.length > 0 && !path.startsWith("/") && !path.includes("\\") && path.split("/").every(p => p && p !== "." && p !== "..");
+  const safePath = path => typeof path === "string" && /^[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)*(?:\/[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)*)*$/.test(path) && path.split("/").every(p => p && p !== "." && p !== "..");
   const failClosed = reason => {
     $("status").classList.remove("available");
     $("statusText").textContent = "PUBLIC APK RELEASE PENDING VERIFICATION";
